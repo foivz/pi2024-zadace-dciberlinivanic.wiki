@@ -53,17 +53,42 @@ U **poglavlju 5** vizualiziramo način interakcije korisnika i softverskog rješ
 ## 2. Općeniti opis
 
 ### 2.1. Perspektiva proizvoda
+Softversko rješenje nije u potpunosti samostalno i neovisno već je u određenim funkcionalnostima ovisan o tehnologijama i vanjskim sustavima. Softversko rješenje bi zajedno s funkcionalnostima tvorio sustav u kojem postoje razna sučelja i odnosi između njih. Dio rješenja vezanih za rad zaposlenika bio bi povezan s bazom podataka za pohranu informacija o vozilima, stanicama, voznim linijama i redu, putnicima...  Sigurnost je ključan element sustava, tako da bi rješenje moralo biti povezano s sigurnosnim sustavima kao što su kontrola pristupa, video nadzor te prikaz u stvarnom vremenu, web servisa ili API-ja za komunikaciju s GPS uređajima u autobusima. Za praćenje lokacija autobusa i prikaza u korisničkom sučelju sustav mora postići integraciju s nekim od pružatelja usluga za praćenje vozila (GPS). Korisničko sučelje jedan je od najbitnijih dijelova softverskog rješenja. Sučelje se može realizirati u obliku  mobilne aplikacije ili web sučelja za korisnike koji će sadržavati informacije o ključnim elementima vezanim za gradski prijevoz. Rješenje mora sadržavati sustav za naplatu karata koji će osigurati provedbu, evidenciju i pohranu transkacija u skladu s pravilima i zakonom.
+
+Softversko rješenje mora koristiti hardver i komunikacijske tehnologije za uspješno izvođenje svih funkcionalsnosti. Svako vozilo moralo bi sadržavati GPS prijemnik preko kojeg bi vozilo slalo svoje lokacijske podatke u određenom formatu (JSON,XML) putem protokola (HTTP, HTTPS) na server pomoću određene mreže (3G, 4G, LTE). Sustav za naplatu unutar kioska na autobusnim stanicama moram bi sadrđavati tablet ili terminal s ekranom osjetljivim na dodir, skenerima za plaćanje (NFC) i POS uređajima. Komunikacija kioska s serverom odvijala bi se bežičnim putem, upotrebom Wi-Fi ili neke druge mreže(3G, 4G, LTE) koristeći HTTPS protokol. Čitač karata koristio bi RFID čitač koji bi omogućio putnicima očitavanje karte prilikom ulaska. Komunikacija između karata i čitača odvijala bi se putem radio frekvencijskog signala prislanjanjem karte na čitač. Obrada informacije o karti i potvrđivanje pristupa odrađivalo bi softversko rješenje. Korištenjem enkripcije podataka tijekom prijenosa podataka osiguralo bi dodatnu sigurnost u cjelokupnom procesu provjere karata. Korisnička sučelja za putnike bila bi realizirana kroz mobilne aplikacije koristeći pametne telefone ili tablete. Komunikacija između servera i aplikacije odvijala bi se putem interneta koristeći HTTPS protokol. Podaci bi se slali u JSON ili XML formatu.
 
 ### 2.2. Funkcije proizvoda
 
+Naručitelji sustava za upravljanje gradskim prijevozom putnika očekuju od softverskog rješenja sljedeće mogućnosti:
+* Ograničavanje pristupa informacijama
+* Definiranje vozila u voznom parku
+* Definiranje autbusnih stanica
+* Definiranje voznih linija i voznog reda
+* Pregled definiranih linija i voznih redova
+* Praćenje  broja putnika u autobusima
+* Prikaz lokacije autobusa na razini stanica (posljednja stanica)
+* Ispis informacija o voznom parku, stanicama, linijama i voznom redu
+* Informacije o linijama i vremenu dolaska na autobusnim stanicama
+* Kupnja autobusnih karata na postavljenim kioscima
+* Čitač karata u autobusima
+
+
 ### 2.3. Karakteristike korisnika
+
+Korisnici softverskog rješenja su zaposlenici javnog prijevoza grada Varaždina i njihovi putnici.Softversko rješenje mora definirati prava korištenja i pristupa za svaku od navedenih uloga. Zaposlenici posjeduju nisku razinu računalne i tehničke pismenosti ali će sustav morati koristiti svakodnevno. Potrebno je osigurati jednostavnost i razumljivost cjelokupnog sustava kako sam sustav nebi narušavao efikasnost i kvalitetu rada zaposlenika. Druga uloga su putnici koji su u najvećoj mjeri umirovljenici. Putnici sustav neće korisiti svakodnevno poput zaposlenika ali također je nužno očuvati jednostavnost i jasnoću dosptupnih informacija. Putnici mogu sadržavati visoku, srednju ili nisku razinu računalne i tehničke pismenosti. Prava pristupa i korištenja podijeljena su na te dvije uloge. Zaposlenici moraju imati najveću razinu prava u samom sustavu dok se putnicima razina prava 
+mora ograničiti.  
 
 ### 2.4. Ograničenja
 
+Softversko rješenje mora prikupljati, pohranjivati i obrađivati osobne podatke putnika što zahtjeva implementaciju sustava za zaštitu privatnosti. GDPR odredbe definiraju način korištenja i zaštite osobnih podataka kojih se razvojni tim mora pridržavati. Od softverskog rješenja očekuje se implementacija funkcionalnosti za pristup osjetljivim podacima.Zbog komunikacije sustava s drugim sustavima i korištenja hardvera pojavljuju se ograničenja u toj domeni. Ograničenja se pojavljuju u obliku ograničenja memorije ili procesora zbog hardverskih kapaciteta. Ograničenja povezivosti se pojavljuju u obliku ovisnosti o mobilnoj mreži, koja je nužna za komunikaciju s autobusima, u dijelovima grada s lošim signalom. Ograničenja se također pojavljuju u prilagodbi s zastarjelim ili nekompatibilnim teknologijama poput sustava za navigaciju, naplatu, kontrolu karata... Ograničenja se također pojavljuju u domeni sigurnosti zbog prijenosa osjetljivih podataka.Kod dijela sustava za kupovinu karata na kioscima pojavljuju se ograničenja fiskalizacije koje sustav treba integrirati radi ispravne naplate i evidentiranja prihoda. Zbog korisnika softverskog rješenja, pojavljuju se ograničenja u domenama korištenja, jednostavnosti i preglednosti tijekom korištenja. Od izvođača se očekuje da softversko rješenje bude u skladu sa dobrim praksama struke. Naručitelj ne postavlja specifična ograničenja s obzirom na metodološki pristup, alate i tehnologiju izrade.
+
+
 ### 2.5. Pretpostavke i ovisnosti
 
-### 2.6. Ostalo
+Zahtjevi navedeni u ovom dokumentu podložni su promjenam u slučaju promjena zakonskih regulativa u navedenim domenama funkicionalnosti sustava. Zbog korištenja tehnologija i vanjskih sustava u slučaju izmjene u odabranoj tehnologiji zbog utjecaja digitalne transformacije, multimodalne integracije, autonomnih vozila, sigurnosti, urbanog planiranja i pametnih gradova mogu se očekivati promjene na razini softverskih zahtjeva.
 
+### 2.6. Ostalo
+Nema potrebe za elaboracijom dodatnih aspekata.
 
 ## 3. Funkcionalni zahtjevi
 
