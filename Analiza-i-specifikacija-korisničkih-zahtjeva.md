@@ -121,7 +121,7 @@ Izvor/Porijeklo | Dokument opisa problemske domene
 Identifikator | FZ-2
 -- | --
 Zahtjev | Sustav će omogućiti definiranje vozila u voznom parku poduzeća.
-Obrazloženje | Sustav mora omogućiti unos postojećih i novih vozila koji su u vlasništvu poduzeća Gradski autobusi Varaždin kako bi se omogućilo praćenje karakteristika i stanja vozila u voznom parku.
+Obrazloženje | Sustav mora omogućiti zaposlenicima unos postojećih i novih vozila koji su u vlasništvu poduzeća Gradski autobusi Varaždin kako bi se omogućilo praćenje karakteristika i stanja vozila u voznom parku.
 Način   provjere | Upisom podataka o vozilu u sustav, lista s popisom svih vozila u voznom parku mora biti ažurirana, pohranjena i mora prikazivati dodano vozilo i omogućiti uređivanje.
 Prioritet   [1-5] | 1
 Izvor/Porijeklo | Dokument opisa problemske domene
@@ -131,7 +131,7 @@ Izvor/Porijeklo | Dokument opisa problemske domene
 Identifikator | FZ-3
 -- | --
 Zahtjev | Sustav će omogućiti definiranje autobusnih stanica.
-Obrazloženje | Sustav mora omogućiti unos autobusnih stanica u sustav kako bi se mogao kreirati precizni vozni red i kasnija optimizacija rada autobusnih linija. 
+Obrazloženje | Sustav mora omogućiti zaposlenicima unos autobusnih stanica u sustav kako bi se mogao kreirati precizni vozni red i kasnija optimizacija rada autobusnih linija. 
 Način   provjere | Upisom podataka o autobusnoj stanici lista autobusnih stanica mora biti ažurirana,pohranjena te mora omogućiti prikazivanje i uređivanje.
 Prioritet   [1-5] | 1
 Izvor/Porijeklo | Dokument opisa problemske domene
@@ -141,7 +141,7 @@ Izvor/Porijeklo | Dokument opisa problemske domene
 Identifikator | FZ-4
 -- | --
 Zahtjev | Sustav će omogućiti definiranje voznih linija i voznih redova.
-Obrazloženje | Sustav mora omogućiti unos voznih linija i voznih redova u sustav radi organizacije autobusnih stanica i učinkovitosti javnog prijevoza.  
+Obrazloženje | Sustav mora omogućiti zaposlenicima unos voznih linija i voznih redova u sustav radi organizacije autobusnih stanica i učinkovitosti javnog prijevoza.  
 Način   provjere | Korisnik će moći unijeti podatake o voznim linijama(naziv,polazišna i odredišna stanica, ruta, termin vožnje, trajanje vožnje) i voznim redovima (vrijeme polazaka i dolazaka na stanici na ruti). Sustav mora pohraniti podatke i omogućiti pregledavanje i uređivanje. 
 Prioritet   [1-5] | 1
 Izvor/Porijeklo | Dokument opisa problemske domene
@@ -152,7 +152,7 @@ Izvor/Porijeklo | Dokument opisa problemske domene
 Identifikator | FZ-5
 -- | --
 Zahtjev | Sustav će omogućiti prikaz lokacije autobusa na razini posljednje stanice.
-Obrazloženje | Sustav mora omogućiti prikaz lokacije autobusa kako bi se povećala sigurnost i zaposlenicima olakšalo planiranje mogućih kašnjenja autobusa. Također, prikazom lokacije autobusa omogućiti će se putnicima lakše čekanje na autobusnim stanicama i olakšati odabir hoće li pričekati autobus ili krenuti pješice. 
+Obrazloženje | Sustav mora omogućiti zaposlenicima i putnicima prikaz lokacije autobusa kako bi se povećala sigurnost i zaposlenicima olakšalo planiranje mogućih kašnjenja autobusa. Također, prikazom lokacije autobusa omogućiti će se putnicima lakše čekanje na autobusnim stanicama i olakšati odabir hoće li pričekati autobus ili krenuti pješice. 
 Način   provjere | Korisnik bi putem aplikacije ili web sučelja dobio informaciju o zadnjoj stanici na koju je autobus stigao. Tijekom vožnje na određenoj liniji mogao bi provjeriti točnost prikaza na aplikaciji ili web sučelju.  
 Prioritet   [1-5] | 1
 Izvor/Porijeklo | Dokument opisa problemske domene
@@ -164,7 +164,7 @@ Izvor/Porijeklo | Dokument opisa problemske domene
 Identifikator | FZ-6
 -- | --
 Zahtjev | Sustav će omogućiti kupnju autobusnih karata putem kioska na autobusnim stanicama.
-Obrazloženje | Sustav mora omogućiti kupnju autobusnih karata putem kioska na autobusnim stanicama što će omogućiti fleksibilnost putnicima i olakšati proces kupovine karata. Uvođenjem ove funkcionalnosti povećava se korisničko iskustvo i dostupnost usluga javnog prijevoza. 
+Obrazloženje | Sustav mora omogućiti putnicima kupnju autobusnih karata putem kioska na autobusnim stanicama što će omogućiti fleksibilnost putnicima i olakšati proces kupovine karata. Uvođenjem ove funkcionalnosti povećava se korisničko iskustvo i dostupnost usluga javnog prijevoza. 
 Način   provjere | Korisnik bi putem kioska odabrao kartu te izvršio plaćanje. Sustav mora izdati kupljenu kartu u fizičkom obliku i izdati račun za obavljenu kupnju.  
 Prioritet   [1-5] | 2
 Izvor/Porijeklo | Dokument opisa problemske domene
@@ -172,7 +172,7 @@ Izvor/Porijeklo | Dokument opisa problemske domene
 Identifikator | FZ-7
 -- | --
 Zahtjev | Sustav će omogućiti ispis izvještaja o voznom parku, autobusnim stanicama, voznim linijama i voznom redu.
-Obrazloženje | Sustav mora omogućiti ispis podataka o voznom parku, autobusnim stanicama, voznim linijama i voznom redu zbog korištenja ispisanih podataka na poslovnim sastancima ali također i pružanju informacija korisnicima koji preferiraju fizičke kopije ili nemaju pristup digitalnim uređajima. 
+Obrazloženje | Sustav mora omogućiti zaposlenicima ispis podataka o voznom parku, autobusnim stanicama, voznim linijama i voznom redu zbog korištenja ispisanih podataka na poslovnim sastancima ali također i pružanju informacija korisnicima koji preferiraju fizičke kopije ili nemaju pristup digitalnim uređajima. 
 Način   provjere | Korisnik će moći putem sučelja za ispis odabrati željene informacije za ispis. Sustav mora ispisati odabrane informacije na papir u formatu A4.  
 Prioritet   [1-5] | 1
 Izvor/Porijeklo | Dokument opisa problemske domene
@@ -191,7 +191,7 @@ Izvor/Porijeklo | Dokument opisa problemske domene
 Identifikator | FZ-9
 -- | --
 Zahtjev | Sustav će omogućiti praćenje broja putnika u autobusima.
-Obrazloženje | Sustav mora omogućiti praćenje broja putnika u autobusima radi planiranja kapaciteta vozila, poboljšanja usluge, smanjenja gužve, učinkovitosti prijevoza i statističkog prikaza radi kasnijih analiza.
+Obrazloženje | Sustav mora omogućiti zaposlenicima praćenje broja putnika u autobusima radi planiranja kapaciteta vozila, poboljšanja usluge, smanjenja gužve, učinkovitosti prijevoza i statističkog prikaza radi kasnijih analiza.
 Način   provjere | Sustav mora koristiti ugrađene senzore na vratima autobusa. Tijekom vožnje će se provjeriti točnost prikupljenih podataka o broju putnika te će se provjeriti ispravnost sustava za obradu i pohranu informacija o broju putnika na aplikaciji ili web sučelju.  
 Prioritet   [1-5] | 2
 Izvor/Porijeklo | Dokument opisa problemske domene
@@ -202,7 +202,7 @@ Izvor/Porijeklo | Dokument opisa problemske domene
 Identifikator | FZ-10
 -- | --
 Zahtjev | Sustav će omogućiti prikaz informacija o linijama na autobusnim stanicama.
-Obrazloženje | Sustav mora omogućiti prikaz informacija o linijama na autobusnim stanicama kako bi se putnici mogli informirati kako doći do određene lokacije u gradu, moraju li presjedati i koliko bi to putovanje trajalo. Funkcionalnost će pridonjeti u odluci putnika hoće li pričekati autobus ili će do svojeg odredišta krenuti pješice. 
+Obrazloženje | Sustav mora omogućiti putnicima prikaz informacija o linijama na autobusnim stanicama kako bi se putnici mogli informirati kako doći do određene lokacije u gradu, moraju li presjedati i koliko bi to putovanje trajalo. Funkcionalnost će pridonjeti u odluci putnika hoće li pričekati autobus ili će do svojeg odredišta krenuti pješice. 
 Način   provjere | Sustav u stvarnom vremenu na autobusnim stanicama u obliku informacijskog panela ili putem mobilne aplikacije mora prikazivati točne informacije o linijama i vremenima dolaska autobusa koje su unaprijed definirane u rasporedima vožnje.
 Prioritet   [1-5] | 3
 Izvor/Porijeklo | Dokument opisa problemske domene
