@@ -198,6 +198,9 @@ Način   provjere | Sustav mora koristiti ugrađene senzore na vratima autobusa.
 Prioritet   [1-5] | 2
 Izvor/Porijeklo | Dokument opisa problemske domene
 
+![Prikupljanje podataka o broju putnika](https://github.com/foivz/pi2024-zadace-dciberlinivanic/assets/162130804/4c0e80e9-f9ea-4db8-951c-36855cf01a44)
+
+
 Identifikator | FZ-10
 -- | --
 Zahtjev | Sustav će omogućiti prikaz informacija o linijama na autobusnim stanicama.
@@ -266,6 +269,10 @@ U narednim verzijama planirana je realizacija ostalih zahtjeva:
 ### 5.6. Skica zaslona za ispis izvještaja 
 
 ![Ispis izvještaja](https://github.com/foivz/pi2024-zadace-dciberlinivanic/assets/162130804/6f51136a-5a9e-4349-8b35-4c2575a979de)
+
+### 5.7. Skica zaslona za statistički prikaz broja putnika u autobusu 
+
+![Prikupljanje podataka o broju putnika](https://github.com/foivz/pi2024-zadace-dciberlinivanic/assets/162130804/22850696-36d6-47e7-ba84-b7218c86ab45)
 
 
 
