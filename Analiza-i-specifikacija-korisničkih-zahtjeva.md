@@ -192,11 +192,11 @@ U narednim verzijama planirana je realizacija ostalih zahtjeva:
 
 ### 4.1. Izgled softvera
 
-### 4.2. Upotrebljivost softvera
+NFZ-1 - Sustav će osigurati jednostavnost i intuitivnost korisničkog sučelja za korištenje
 
-### 4.3. Performanse softvera
+### 4.2. Performanse softvera
 
-### 4.4. Izvođenje softvera i okruženje
+NFZ-2 - Sustav će osigurati brz odaziv tijekom prikaza informacija s maksimalnim vremenom odaziva do 3 sekunde.
 
 ### 4.5. Sigurnost i privatnost
 
