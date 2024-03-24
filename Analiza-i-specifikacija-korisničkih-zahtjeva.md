@@ -34,6 +34,7 @@ Implementacijom i korištenjem softverskog rješenja očekuje se olakšani, kval
 * **Baza podataka** - organizirana zbirka logički povezanih, pretražljivih i međusobno ovisnih podataka (informacija), pohranjena u nekom od računalno čitljivih medija.
 * **Web servis** - aplikacija smještena na serveru, koja je pored osnovne namjene dizajnirana da podrži interakciju između dva uređaja preko mreže i omogući razmjenu informacija između njih
 * **API (Application programming interface)** - skup određenih pravila i specifikacija koje programeri slijede tako da se mogu služiti uslugama ili resursima operacijskog sustava ili nekog drugog složenog programa kao standardne biblioteke rutina (funkcija, procedura, metoda), struktura podataka, objekata i protokola
+* **Korisničko sučelje** - skup sredstava koja omogućuju interakciju između čovjeka i računala,programa ili sustava
 * **GPS (Globalni položajni sustav)** - satelitski radionavigacijski sustav za određivanje položaja na Zemlji ili u njezinoj blizini
 * **JSON (JavaScript Object Notation)** - tekstualni format za pohranu i prijenos podataka
 * **XML (Extensible Markup Language)** - softverski i hardverski neovisan alat za pohranu i prijenos podataka
