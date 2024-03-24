@@ -26,7 +26,7 @@ Implementacijom i korištenjem softverskog rješenja očekuje se olakšani, kval
 * **Autobusna stanica** - mjesto za zaustavljanje autobusa koje služi ukrcavanju ili iskrcavanju putnika
 * **Vozni park** - skup svih transportnih sredstava autotransportne organizacije (autobusi, teretna motorna vozila, tegljači, prikolice...)
 * **Vozna linija** - linija na kojoj se obavlja prijevoz između početnog i završnog autobusnog stajališta
-* **Vozni red** - akt koji sadrži:naziv prijevoznika, liniju na kojoj se obavlja linijski prijevoz u cestovnom prometu, vrstu linije, redoslijed autobusnih kolodvora i autobusnih stajališta i njihovu udaljenost od mjesta gdje počinje linija, vrijeme dolaska na autobusne kolodvore i vrijeme polaska s autobusnih kolodvora, odnosno autobusnih stajališta, režim održavanja linija, razdoblje u kojem se održava linija, te rok važenja voznog reda
+* **Vozni red** - akt koji sadrži: naziv prijevoznika, liniju na kojoj se obavlja linijski prijevoz u cestovnom prometu, vrstu linije, redoslijed autobusnih kolodvora i autobusnih stajališta i njihovu udaljenost od mjesta gdje počinje linija, vrijeme dolaska na autobusne kolodvore i vrijeme polaska s autobusnih kolodvora, odnosno autobusnih stajališta, režim održavanja linija, razdoblje u kojem se održava linija, te rok važenja voznog reda
 * **Čitač autobusnih karata** - uređaj za kontrolu karata koji omogućuje kontrolu valjanosti autobusnih karata
 * **Kiosk** - objekt na autobusnoj stanici namijenjen za prodaju karata za javni prijevoz. 
 * **Jedinstvena vozna karta** - vozna karta koja putniku omogućava korištenje javnog linijskog prijevoza putnika u različitim granama prometa na području Republike Hrvatske
