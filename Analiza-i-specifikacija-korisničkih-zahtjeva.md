@@ -51,6 +51,8 @@ Implementacijom i korištenjem softverskog rješenja očekuje se olakšani, kval
 [Online]. Available: http://ieeexplore.ieee.org/servlet/opac?punumber=5841
 2. Dokument opisa problemske domene
 3. Zakon o prijevozu u cestovnom prometu, 2022, [Online], Available: https://www.zakon.hr/z/245/Zakon-o-prijevozu-u-cestovnom-prometu
+4. Hrvatska enciklopedija, 2024, [Online], Available: https://enciklopedija.hr/
+5. W3Schools, 2024, [Online], Available: https://www.w3schools.com/ 
 
 ### 1.5. Struktura dokumenta
 
