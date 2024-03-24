@@ -99,6 +99,9 @@ Način   provjere | Upisom ispravnih podataka za prijavu u sustav treba rezultir
 Prioritet   [1-5] | 1
 Izvor/Porijeklo | Dokument opisa problemske domene
 
+![Prijava u sustav](https://github.com/foivz/pi2024-zadace-dciberlinivanic/assets/162130804/c6f39383-e451-4350-b3c0-1cb8e6b941a9)
+
+
 Identifikator | FZ-2
 -- | --
 Zahtjev | Sustav će omogućiti definiranje vozila u voznom parku poduzeća.
@@ -106,6 +109,9 @@ Obrazloženje | Sustav mora omogućiti unos postojećih i novih vozila koji su u
 Način   provjere | Upisom podataka o vozilu u sustav lista s popisom svih vozila u voznom parku mora biti ažurirana, pohranjena i mora prikazivati dodano vozilo i omogućiti uređivanje.
 Prioritet   [1-5] | 1
 Izvor/Porijeklo | Dokument opisa problemske domene
+
+![Definiranje voznog parka](https://github.com/foivz/pi2024-zadace-dciberlinivanic/assets/162130804/3fd7ccee-904d-4bed-8003-a1d95aa0f292)
+
 
 Identifikator | FZ-3
 -- | --
@@ -115,6 +121,9 @@ Način   provjere | Upisom podataka o autobusnoj stanici lista autobusnih stanic
 Prioritet   [1-5] | 1
 Izvor/Porijeklo | Dokument opisa problemske domene
 
+![Autobusne stanice](https://github.com/foivz/pi2024-zadace-dciberlinivanic/assets/162130804/797fd4c4-6b9b-416e-8218-3677de2c37ac)
+
+
 Identifikator | FZ-4
 -- | --
 Zahtjev | Sustav će omogućiti definiranje voznih linija i voznih redova.
@@ -123,6 +132,9 @@ Način   provjere | Korisnik će moći unijeti podatake o voznim linijama(naziv,
 Prioritet   [1-5] | 1
 Izvor/Porijeklo | Dokument opisa problemske domene
 
+![Vozni red](https://github.com/foivz/pi2024-zadace-dciberlinivanic/assets/162130804/0ece318a-781f-4aab-b6ec-d155f3ac6b41)
+
+
 Identifikator | FZ-5
 -- | --
 Zahtjev | Sustav će omogućiti prikaz lokacije autobusa na razini posljednje stanice.
@@ -130,6 +142,10 @@ Obrazloženje | Sustav mora omogućiti prikaz lokacije autobusa kako bi se pove�
 Način   provjere | Korisnik bi putem aplikacije ili web sučelja dobio informaciju o zadnjoj stanici na koju je autobus stigao. U komunikaciji s vozačem mogao bi provjeriti točnost prikaza na aplikaciji ili web sučelju.  
 Prioritet   [1-5] | 1
 Izvor/Porijeklo | Dokument opisa problemske domene
+
+![Lokacija autobusa](https://github.com/foivz/pi2024-zadace-dciberlinivanic/assets/162130804/1e7a99f2-36b3-4839-bf4a-1815b1ac4253)
+
+
 
 Identifikator | FZ-6
 -- | --
@@ -141,11 +157,14 @@ Izvor/Porijeklo | Dokument opisa problemske domene
 
 Identifikator | FZ-7
 -- | --
-Zahtjev | Sustav će omogućiti ispis podataka o voznom parku, autobusnim stanicama, voznim linijama i voznom redu.
+Zahtjev | Sustav će omogućiti ispis izvještaja o voznom parku, autobusnim stanicama, voznim linijama i voznom redu.
 Obrazloženje | Sustav mora omogućiti ispis podataka o voznom parku, autobusnim stanicama, voznim linijama i voznom redu zbog korištenja ispisanih podataka na poslovnim sastancima ali također i pružanju informacija korisnicima koji preferiraju fizičke kopije ili nemaju pristup digitalnim uređajima. 
 Način   provjere | Korisnik će moći putem sučelja za ispis odabrati željene informacije za ispis. Sustav mora ispisati odabrane informacije na papir u formatu A4.  
 Prioritet   [1-5] | 1
 Izvor/Porijeklo | Dokument opisa problemske domene
+
+![Ispis izvještaja](https://github.com/foivz/pi2024-zadace-dciberlinivanic/assets/162130804/de5dd5ad-b48d-40c0-b45c-75bd2a80d47f)
+
 
 Identifikator | FZ-8
 -- | --
@@ -192,23 +211,45 @@ U narednim verzijama planirana je realizacija ostalih zahtjeva:
 
 ### 4.1. Izgled softvera
 
-NFZ-1 - Sustav će osigurati jednostavnost i intuitivnost korisničkog sučelja za korištenje
+**NFZ-1** - Sustav će osigurati korporativni stil koristeći dizajn prilagođen simbolima i bojama grada Varaždina.
 
 ### 4.2. Performanse softvera
 
-NFZ-2 - Sustav će osigurati brz odaziv tijekom prikaza informacija s maksimalnim vremenom odaziva do 3 sekunde.
+**NFZ-2** - Sustav će osigurati brz odaziv tijekom prikaza informacija s maksimalnim vremenom odaziva do 3 sekunde.
 
-### 4.5. Sigurnost i privatnost
+### 4.3. Sigurnost i privatnost
 
-### 4.6. Ostalo
+**NFZ-3** - Sustav će osigurati visoku razinu zaštite korisničkih podataka koristeći smjernice GDPR-a.
+
+### 4.4. Upotrebljivost softvera
+
+**NFZ-4** - Sustav će osigurati jednostavnost i intuitivnost korisničkog sučelja za korištenje.
 
 ## 5. Skice zaslona
 
+### 5.1. Skica zaslona za prijavu korisnika u sustav
 
+![Prijava u sustav](https://github.com/foivz/pi2024-zadace-dciberlinivanic/assets/162130804/c500c32c-38f3-4667-a6c9-c0cc3be55336)
 
+### 5.2. Skica zaslona za definiranje vozila u voznom parku
 
+![Definiranje voznog parka](https://github.com/foivz/pi2024-zadace-dciberlinivanic/assets/162130804/d55354ae-9ef0-4e3b-814f-7ad061a2e08b)
 
+### 5.3. Skica zaslona za definiranje autobusnih stanica
 
+![Autobusne stanice](https://github.com/foivz/pi2024-zadace-dciberlinivanic/assets/162130804/d2bed0c8-671a-4724-af85-e25663bfa45d)
+
+### 5.4. Skica zaslona za definiranje voznih linija i voznog reda
+
+![Vozni red](https://github.com/foivz/pi2024-zadace-dciberlinivanic/assets/162130804/6d4cb86b-b150-4aa9-b17b-1718544bc95a)
+
+### 5.5. Skica zaslona za prikaz lokacije autobusa na razini posljednje stanice
+
+![Lokacija autobusa](https://github.com/foivz/pi2024-zadace-dciberlinivanic/assets/162130804/6249948c-d25f-4f4d-ad1c-a254bc61940e)
+
+### 5.6. Skica zaslona za ispis izvještaja 
+
+![Ispis izvještaja](https://github.com/foivz/pi2024-zadace-dciberlinivanic/assets/162130804/6f51136a-5a9e-4349-8b35-4c2575a979de)
 
 
 
