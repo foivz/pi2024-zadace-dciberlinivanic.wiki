@@ -126,8 +126,7 @@ Način   provjere | Upisom podataka o vozilu u sustav, lista s popisom svih vozi
 Prioritet   [1-5] | 1
 Izvor/Porijeklo | Dokument opisa problemske domene
 
-![Definiranje voznog parka](https://github.com/foivz/pi2024-zadace-dciberlinivanic/assets/162130804/3fd7ccee-904d-4bed-8003-a1d95aa0f292)
-
+![Vozni red](https://github.com/foivz/pi2024-zadace-dciberlinivanic/assets/162130804/33048cb9-c713-4342-963c-773e93378d99)
 
 Identifikator | FZ-3
 -- | --
@@ -137,8 +136,7 @@ Način   provjere | Upisom podataka o autobusnoj stanici lista autobusnih stanic
 Prioritet   [1-5] | 1
 Izvor/Porijeklo | Dokument opisa problemske domene
 
-![Autobusne stanice](https://github.com/foivz/pi2024-zadace-dciberlinivanic/assets/162130804/797fd4c4-6b9b-416e-8218-3677de2c37ac)
-
+![Autobusne stanice](https://github.com/foivz/pi2024-zadace-dciberlinivanic/assets/162130804/0460179b-b588-4549-9678-dfa90bb96576)
 
 Identifikator | FZ-4
 -- | --
@@ -252,11 +250,11 @@ U narednim verzijama planirana je realizacija ostalih zahtjeva:
 
 ### 5.2. Skica zaslona za definiranje vozila u voznom parku
 
-![Definiranje voznog parka](https://github.com/foivz/pi2024-zadace-dciberlinivanic/assets/162130804/d55354ae-9ef0-4e3b-814f-7ad061a2e08b)
+![Vozni red](https://github.com/foivz/pi2024-zadace-dciberlinivanic/assets/162130804/6d0aca1d-fa11-4193-971f-426ea13402d1)
 
 ### 5.3. Skica zaslona za definiranje autobusnih stanica
 
-![Autobusne stanice](https://github.com/foivz/pi2024-zadace-dciberlinivanic/assets/162130804/d2bed0c8-671a-4724-af85-e25663bfa45d)
+![Autobusne stanice](https://github.com/foivz/pi2024-zadace-dciberlinivanic/assets/162130804/7fd08582-fde9-49ed-ab8b-468dd282e54c)
 
 ### 5.4. Skica zaslona za definiranje voznih linija i voznog reda
 
