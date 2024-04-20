@@ -112,4 +112,10 @@ U ovom dijelu prikazan je kompletan dijagram klasa koji prikazuje sve klase defi
 ![Kompletan CD](https://github.com/foivz/pi2024-zadace-dciberlinivanic/assets/162130804/c77be431-1259-49ed-ba90-559f0ec830fa)
 
 
-## 2.5. Kompletan model podataka (ERA dijagram
+## 2.5. Kompletan model podataka (ERA dijagram)
+
+U ovom dijelu, prikazan je kompletan ERA model za slučajeve korištenja koji su bili detaljno analizirani. ERA model prikazuje entitete, njihove atribute i veze između entiteta. Sastoji se od  6 entiteta, a to su zaposlenik, obrazac za unos vozila, forma za generiranje izvještaja, baza podataka,  vozila i izvještaji.
+
+![ERA](https://github.com/foivz/pi2024-zadace-dciberlinivanic/assets/162130804/d1715386-d166-4885-a9c2-2521362e2b54)
+
+
