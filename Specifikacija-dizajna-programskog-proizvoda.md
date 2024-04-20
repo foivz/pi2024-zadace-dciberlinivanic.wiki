@@ -42,7 +42,7 @@ U ovom dijelu prikazan je dijagram slijeda razine dizajna za slučaj korištenja
 
 ### 2.2.4. Dijagram aktivnosti _Definiranje vozila u voznom parku poduzeća_
 
-U ovom dijelu prikazan je dijagram aktivnosti srednje razine detalja za slučaj korištenja _Definiranje vozila u vozni park_. U dijagram aktivnosti uključeni su zaposlenik i sustav za upravljanje gradskim prijevozom putnika. Slučaj započinje aktivnosti zaposlenika koji pristupa formi za definiranje  vozila. Nakon toga, zaposlenik unosi podatke i traži njihovo spremanje pomoću gumba "Upiši". Ukoliko je gumb pritisnut, uspostavlja se veza sa sustavom a u suprotnom zaposlenik pritišće gumb "Odustani" i forma za upis se zatvara. Sustav stupa u kontakt s bazom podataka te se vrši unos podataka u vozilu u sustav. Ukoliko su uneseni podaci ispravni, sustav sprema podatke , provjerava jesu li se podaci spremili te šalje povratnu poruku zaposleniku o uspješnosti spremanja.
+U ovom dijelu prikazan je dijagram aktivnosti srednje razine detalja za slučaj korištenja _Definiranje vozila u vozni park_. U dijagram aktivnosti uključeni su zaposlenik i sustav za upravljanje gradskim prijevozom putnika. Slučaj započinje aktivnosti zaposlenika koji pristupa formi za definiranje  vozila. Nakon toga, zaposlenik unosi podatke i traži njihovo spremanje pomoću gumba "Upiši". Ukoliko je gumb pritisnut, uspostavlja se veza sa sustavom a u suprotnom zaposlenik pritišće gumb "Odustani" i forma za upis se zatvara. Sustav stupa u kontakt s bazom podataka te se vrši unos podataka o vozilu u sustav. Ukoliko su uneseni podaci ispravni, sustav sprema podatke , provjerava jesu li se podaci spremili te šalje povratnu poruku zaposleniku o uspješnosti spremanja.
 
 ![Dijagram aktivnosti - definiranje vozila ](https://github.com/foivz/pi2024-zadace-dciberlinivanic/assets/162130804/98cee006-a2e1-4dcd-bcb8-d4fdc11bdf79)
 
@@ -85,10 +85,31 @@ Skice ekrana za slučaj korištenja _Ispisivanje statističkog izvještaja autob
 
 U ovom dijelu prikazan je dijagram slijeda razine dizajna za slučaj korištenja _Ispisivanje statističkog izvještaja autobusnih linija_. Dijagram prikazuje interakciju zaposlenika i sustava uz prikaz interne komunikacije između objekata sustava. Dijagram se sastoji od instanci Zaposlenik(uloga), FormaZaGeneriranjeIzvještaja (stereotip sustava), KreatoraIzvještaja (stereotip sustava), RepozitorijPodataka(stereotip kontrole), Izvještaj (stereotip entiteta) i PristupBazaPodataka (stereotip granice) te poruka i odgovora između instanci. Zaposlenik komunicira sa sustavom preko forme za generiranje izvještaja. Nakon odabira autobusne stanice, unutar sustava se kreira statistički izvještaj podatka za odabranu liniju. RepozitorijPodataka čita podatke i baze podataka o odabranoj liniji za odabrani mjesec i pomoću tih podataka stvara objekt s tim podacima. KreatorIzvještaja primjenjuje matematičke formule za izračun statističkih podataka na temelju dohvaćenih podatka iz baze. Izvještaj se na kraju prikazuje zaposleniku koji može dobiveni sadržaj ispisati u papirnatom obliku.
 
+![SD - Statistički izvještaj](https://github.com/foivz/pi2024-zadace-dciberlinivanic/assets/162130804/30d71aef-277b-433e-89f2-c19907a90b65)
 
-### 2.3.4. Dijagram aktivnosti UC2
-### 2.3.5 Dijagram klasa UC2
+
+### 2.3.4. Dijagram aktivnosti _Ispisivanje statističkog izvještaja autobusnih linija_
+
+U ovom dijelu prikazan je dijagram aktivnosti srednje razine detalja za slučaj korištenja _Ispisivanje statističkog izvještaja autobusnih linija_. U dijagram aktivnosti uključeni su zaposlenik i sustav za upravljanje gradskim prijevozom putnika. Slučaj započinje aktivnosti zaposlenika koji pristupa formi za generiranje izvještaja. Nakon toga, zaposlenik unosi željenu autobusnu stanicu i mjesec uz pomoć gumba "Generiraj izvještaj". Ukoliko je gumb pritisnut, uspostavlja se veza sa sustavom. Sustav stupa u kontakt s bazom podataka te se vrši dohvaćanje podataka o odabranoj autobusnoj stanici. Nakon dohvata podataka, KreatorIzvještaja kreira izvještaj i šalje ga formi za generiranje izvještaja koja ga prikazuje zaposleniku. Zaposlenik ima opciju odabrati gumb "Ispiši" kojim pokreće akciju ispisa izvještaja u papirnati oblik. Nakon završenog ispisa, sustav šalje poruku o uspješnom ispisu zaposleniku koji ju zaprima.
+
+![Statistički izvještaj](https://github.com/foivz/pi2024-zadace-dciberlinivanic/assets/162130804/f27c4c30-556b-4206-b242-c5f46e3e3a25)
+
+
+
+
+### 2.3.5 Dijagram klasa _Ispisivanje statističkog izvještaja autobusnih linija_
+
+U ovom dijelu prikazan je dijagram klasa za slučaj korištenja _Ispisivanje statističkog izvještaja autobusnih linija_. Dijagram sadrži 6 klasa i veze između svake od njih. Vezom kompozicije povezane su klase RepozitorijPodataka i klasa Podaci te klasa KreatorIzvještaja s klasom Izvještaj. Vezom agregacije povezane su klase RepozitorijPodataka s PristupBaziPodataka i klasom KreatorIzvještaja. Klasa Kreatorizvještaja povezana je s klasom FormaZaGeneriranjeIzvještaja vezom agregacije. 
+
+![Statistički izvještaj](https://github.com/foivz/pi2024-zadace-dciberlinivanic/assets/162130804/0dac40a8-0b6b-4acc-9ccd-c6188a682d9a)
+
+
 
 ## 2.4. Kompletan dijagram klasa
+
+U ovom dijelu prikazan je kompletan dijagram klasa koji prikazuje sve klase definirane za analizirane slučajeve korištenja _Definiranje vozila u voznom parku poduzeća_ i _Ispisivanje statističkog izvještaja autobusnih linija_. Definiranje vozila u voznom parku i generiranje statističkog izvještaja za autobusne linije povezani su vezom agregacije  preko klase PristupBaziPodataka koju i jedan i drugi koriste putem RepozitorijVozila i RepozitorijaPodaci za ostvarivanje svojih funkcionalnosti. 
+
+![Kompletan CD](https://github.com/foivz/pi2024-zadace-dciberlinivanic/assets/162130804/c77be431-1259-49ed-ba90-559f0ec830fa)
+
 
 ## 2.5. Kompletan model podataka (ERA dijagram
