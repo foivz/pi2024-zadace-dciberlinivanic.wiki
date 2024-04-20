@@ -42,14 +42,50 @@ U ovom dijelu prikazan je dijagram slijeda razine dizajna za slučaj korištenja
 
 ### 2.2.4. Dijagram aktivnosti _Definiranje vozila u voznom parku poduzeća_
 
-U ovom dijelu prikazan je dijagram aktivnosti srednje razine detalja za slučaj korištenja _Definiranje vozila u vozni park_. U dijagram aktivnosti uključeni su zaposlenik i sustav za upravljanje gradskim prijevozom putnika. Slučaj započinje aktivnosti zaposlenika koji pristupa formi za definiranje  vozila. Nakon toga, zaposlenik unosi podatke i traži njihovo spremanje pomoću gumba "Upiši". Ukoliko je gumb pritisnut, uspostavlja se veza sa sustavom a u suprotnom zaposlenik pritišće gumb "Odustani" i forma za upis se zatvara. 
+U ovom dijelu prikazan je dijagram aktivnosti srednje razine detalja za slučaj korištenja _Definiranje vozila u vozni park_. U dijagram aktivnosti uključeni su zaposlenik i sustav za upravljanje gradskim prijevozom putnika. Slučaj započinje aktivnosti zaposlenika koji pristupa formi za definiranje  vozila. Nakon toga, zaposlenik unosi podatke i traži njihovo spremanje pomoću gumba "Upiši". Ukoliko je gumb pritisnut, uspostavlja se veza sa sustavom a u suprotnom zaposlenik pritišće gumb "Odustani" i forma za upis se zatvara. Sustav stupa u kontakt s bazom podataka te se vrši unos podataka u vozilu u sustav. Ukoliko su uneseni podaci ispravni, sustav sprema podatke , provjerava jesu li se podaci spremili te šalje povratnu poruku zaposleniku o uspješnosti spremanja.
+
+![Dijagram aktivnosti - definiranje vozila ](https://github.com/foivz/pi2024-zadace-dciberlinivanic/assets/162130804/98cee006-a2e1-4dcd-bcb8-d4fdc11bdf79)
+
+
 
 ### 2.2.5 Dijagram klasa _Definiranje vozila u voznom parku poduzeća_
 
-## 2.3. Specifikacija slučaja korištenja <naziv UC2>
-### 2.3.1. Detaljna specifikacija UC2
-### 2.3.2. Skice ekrana uključenih u UC2
-### 2.3.3. Dijagram slijeda UC2
+U ovom dijelu prikazan je dijagram klasa za slučaj korištenja _Definiranje vozila u vozni park_. Na dijagramu definirano je pet klasa od kojih je jedna apstrakna. Apstraktna klasa PodacioVozilu sadrži sve ono što općenito vrijedi za svako vozilo. Klasa RepozitorijRezervacije sadrži parametar UneseniPodaci instance klase Rezervacija i povezani su vezom kompozicije. Vezom agregacije povezane su klase  FormazaDefiniranjeVozila, RepozitorijVozila i PristupBaziPodataka. Klasom apstrakcije povezane su klase koje samo dohvaćaju instance druge klase, dok su vezom kompozicije povezane klase koje nastaju unutar već stvorene klase (Vozilo nastaje unutar RepozitorijVozilo).
+
+![CD - Definiranje vozila](https://github.com/foivz/pi2024-zadace-dciberlinivanic/assets/162130804/1057af31-8b8d-44e6-88fa-70d49259bcea)
+
+
+## 2.3. Specifikacija slučaja korištenja _Ispisivanje statističkog izvještaja autobusnih linija_
+### 2.3.1. Detaljna specifikacija _Ispisivanje statističkog izvještaja autobusnih linija_
+
+U ovom dijelu navedena je detaljna specifikacija za slučaj korištenja _Ispisivanje statističkog izvještaja autobusnih linija_. Unutar tablice opisa navedeni su naziv, kratak opis, sudionici, okidač, preduvjet, stanje sustava nakon izvršenja, iznimke, stanje sustava nakon pojave iznimke, standardni proces te alternativni proces.
+
+Naziv | Opis
+-- | --
+Naziv | Ispisivanje statističkog izvještaja autobusnih linija.
+Kratki opis | Sustav će omogućiti ispis statističkog izvještaja za autobusne linije.
+Sudionici | Zaposlenik
+Okidač | Zaposlenik pristupa generiranju izvještaja.
+Preduvjet | Zaposlenik je prijavljen u sustav. <br /> Vozila su evidentirana u sustavu. <br /> Autobusne stanice su evidentirane u sustavu.
+Stanje sustava nakon uspješnog izvršenja | Generiran je statistički izvještaj o autobusnoj liniji.
+Iznimke | Nije primjenjivo.
+Stanje sustava nakon pojave iznimke | Nije primjenjivo.
+Standardni proces | (1) Zaposlenik traži generiranje izvještaja za određenu autobusnu liniju. <br /> (2) Sustav pokreće generiranje izvještaja. <br /> (3) Sustav dohvaća podatke za odabranu autobusnu liniju. <br /> (4) Sustav prikazuje podatke autobusne linije. <br /> (5) Zaposlenik traži zatvaranje statističkog izvještaja. <br /> (6) Sustav zatvara statistički izvještaj. 
+Alternativni proces |  Nije primjenjivo
+
+### 2.3.2. Skice ekrana uključenih u _Ispisivanje statističkog izvještaja autobusnih linija_.
+
+Skice ekrana za slučaj korištenja _Ispisivanje statističkog izvještaja autobusnih linija_ sastoji se od forme koja u sebi sadrži okvir za odabir autobusne linije i mjeseca za koje zaposlenik želi prikaz statističkih podataka te prikaza podataka o broju operativnih autobusa na toj liniji, broju stanica,  podatke o najprometnijim stanicama, prosječnom broju putnika, prihodu i troškovima autobusa na toj liniji. Forma se sastoji od gumba "Generiraj izvještaj" koji služi za prikaz statističkih podataka odabrane linije. Nakon generiranja sadržaja, gumb se mijenja u "Ispis" koji pruža mogućnost ispisa dobivenih statističkih podataka u papirnati oblik.
+
+![Forma](https://github.com/foivz/pi2024-zadace-dciberlinivanic/assets/162130804/6c950954-74ca-446e-a233-921e8ea02919)
+
+![Ispunjena forma](https://github.com/foivz/pi2024-zadace-dciberlinivanic/assets/162130804/1e835d23-52b9-4b35-bb46-a58aaf369063)
+
+### 2.3.3. Dijagram slijeda  _Ispisivanje statističkog izvještaja autobusnih linija_
+
+U ovom dijelu prikazan je dijagram slijeda razine dizajna za slučaj korištenja _Ispisivanje statističkog izvještaja autobusnih linija_. Dijagram prikazuje interakciju zaposlenika i sustava uz prikaz interne komunikacije između objekata sustava. Dijagram se sastoji od instanci Zaposlenik(uloga), FormaZaGeneriranjeIzvještaja (stereotip sustava), KreatoraIzvještaja (stereotip sustava), RepozitorijPodataka(stereotip kontrole), Izvještaj (stereotip entiteta) i PristupBazaPodataka (stereotip granice) te poruka i odgovora između instanci. Zaposlenik komunicira sa sustavom preko forme za generiranje izvještaja. Nakon odabira autobusne stanice, unutar sustava se kreira statistički izvještaj podatka za odabranu liniju. RepozitorijPodataka čita podatke i baze podataka o odabranoj liniji za odabrani mjesec i pomoću tih podataka stvara objekt s tim podacima. KreatorIzvještaja primjenjuje matematičke formule za izračun statističkih podataka na temelju dohvaćenih podatka iz baze. Izvještaj se na kraju prikazuje zaposleniku koji može dobiveni sadržaj ispisati u papirnatom obliku.
+
+
 ### 2.3.4. Dijagram aktivnosti UC2
 ### 2.3.5 Dijagram klasa UC2
 
