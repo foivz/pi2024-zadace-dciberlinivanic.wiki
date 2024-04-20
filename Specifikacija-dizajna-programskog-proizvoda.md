@@ -1,1 +1,1 @@
-# Sustav za upravljanje gradskim prijevozom putnika
+# Specifikacija dizajna programskog proizvoda za sustav za upravljanje gradskim prijevozom putnika
