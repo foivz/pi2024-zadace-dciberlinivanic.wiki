@@ -50,9 +50,10 @@ U ovom dijelu prikazan je dijagram aktivnosti srednje razine detalja za slučaj 
 
 ### 2.2.5 Dijagram klasa _Definiranje vozila u voznom parku poduzeća_
 
-U ovom dijelu prikazan je dijagram klasa za slučaj korištenja _Definiranje vozila u vozni park_. Na dijagramu definirano je pet klasa od kojih je jedna apstrakna. Apstraktna klasa PodacioVozilu sadrži sve ono što općenito vrijedi za svako vozilo. Klasa RepozitorijRezervacije sadrži parametar UneseniPodaci instance klase Rezervacija i povezani su vezom kompozicije. Vezom agregacije povezane su klase  FormazaDefiniranjeVozila, RepozitorijVozila i PristupBaziPodataka. Klasom apstrakcije povezane su klase koje samo dohvaćaju instance druge klase, dok su vezom kompozicije povezane klase koje nastaju unutar već stvorene klase (Vozilo nastaje unutar RepozitorijVozilo).
+U ovom dijelu prikazan je dijagram klasa za slučaj korištenja _Definiranje vozila u vozni park_. Na dijagramu definirano je četiri klase od kojih je jedna apstrakna. Apstraktna klasa PodacioVozilu sadrži sve ono što općenito vrijedi za svako vozilo. Klasa Vozilo nsaljeđuje atribute od klase PodacioVozilu te također sadrži svoje vlastite atribute. Klase Zaposlenik i TipVozila povezane su s klasom Vozilo vezom agregacije te one služe kao pomoćne klase iz kojih se uzimaju atributi Tip i Korime te se povezuju s istoimenim atributimau klasi Vozilo. Na dijagramu klasa prikazani su i repozitoriji koji služe za definiranje metoda koje omogućavaju pravilan rad s bazom podataka te potrebne funkcionalnosti za definirani slučaj korištenja.
 
-![CD - Definiranje vozila](https://github.com/foivz/pi2024-zadace-dciberlinivanic/assets/162130804/1057af31-8b8d-44e6-88fa-70d49259bcea)
+![Dijagram klasa](https://github.com/foivz/pi2024-zadace-dciberlinivanic/assets/162130804/4661a24d-3e92-463a-9eec-4a098e0fe0b2)
+
 
 
 ## 2.3. Specifikacija slučaja korištenja _Ispisivanje statističkog izvještaja autobusnih linija_
